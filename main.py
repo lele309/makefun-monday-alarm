@@ -1,6 +1,6 @@
 from pathlib import Path
 
-monday_mess_line = "Monday ate my alarm, hid my keys in yesterday's jeans, and left one sock in charge of negotiations."
-monday_mess_path = Path("/output/entry.txt")
-monday_mess_path.parent.mkdir(parents=True, exist_ok=True)
-monday_mess_path.write_text(monday_mess_line.strip())
+hostage_line = "Monday ate my alarm, drank my coffee, and left my keys in Friday's coat—I'm not late, I'm being held hostage by the calendar."
+hostage_path = Path("/output/entry.txt")
+hostage_path.parent.mkdir(parents=True, exist_ok=True)
+hostage_path.write_text(hostage_line.strip(), encoding="utf-8")
